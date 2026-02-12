@@ -1,2 +1,6 @@
 Hello World IM Avinash
+<<<<<<< HEAD
 git This is the best time to learn about the git
+=======
+This is the best time to learn about the git
+>>>>>>> feature
